@@ -1,0 +1,5 @@
+<style id="psn-light-theme">
+/* 原版浅色：仅翻转与恢复色相，冷青调。注释保持在 style 内，避免泄漏到页面。 */
+:root{color-scheme:light!important}
+html{filter:invert(1) hue-rotate(180deg)}
+</style>

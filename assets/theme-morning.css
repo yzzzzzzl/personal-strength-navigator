@@ -1,0 +1,5 @@
+<style id="psn-light-theme">
+/* 晨曦暖阳：比朝阳更明显的暖黄调，像清晨的阳光洒在纸上。 */
+:root{color-scheme:light!important}
+html{filter:invert(1) hue-rotate(180deg) sepia(.5) saturate(1.6) brightness(1.05)}
+</style>

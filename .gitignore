@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 生成的报告成品（可选保留示例，默认忽略临时产物）
+*.html.bak
+*.tmp
+.DS_Store
+Thumbs.db

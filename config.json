@@ -1,0 +1,29 @@
+{
+  "_readme": "个人优势导航 · 展示层配置。改这里即可换品牌名与外观，无需动模板/运行时。改后重新运行 render_report.py 生效。schema 与访谈逻辑不受影响。",
+  "brand": {
+    "name": "个人优势导航",
+    "report_title": "个人优势导航 · 五屏互动报告",
+    "appbar_name": "个人优势导航",
+    "icon": "✳"
+  },
+  "theme": {
+    "mode": "light",
+    "css_file": "assets/theme-sunrise.css",
+    "_presets": "主题预设（改 css_file 一行即可切换，重新渲染生效）：朝阳=assets/theme-sunrise.css（默认，明亮暖白+多彩词云）｜晨曦暖阳=assets/theme-morning.css（更暖的黄调）｜清新天空=assets/theme-fresh.css（冷白清爽、色相鲜亮）｜原版冷青=assets/theme-light.css。想更暖/更冷，改对应 css 文件里 html{filter:...} 的 sepia 数值（0=不染暖，越大越暖）与 saturate（越大越鲜艳）。",
+    "_note": "若想恢复原深色，把 mode 改 dark（将不注入任何主题层，走模板原生深色）。主题以 <style> 注入两个模板的 </head> 前，注释务必写在 <style> 内部，否则会作为文本泄漏到页面顶部。"
+  },
+  "design": {
+    "enabled": true,
+    "css_file": "assets/design-vivid.css",
+    "_note": "视觉重塑层（在主题之后注入，叠加差异化设计）：晨曦光斑背景、玻璃顶栏、大标题、卡片彩条与柔和阴影、胶囊导航与分页。设 enabled=false 可关闭，回到纯主题版。想自定义可指向自己的 css 文件。"
+  },
+  "ui": {
+    "hide_motion_toggle": true,
+    "_note": "隐藏顶栏的动效开关按钮（默认 true=去掉）。用 CSS 隐藏而非删除 DOM，因 runtime.js 多处引用该按钮 id，删除会报错；此开关独立于主题/设计层，始终生效。想恢复按钮设为 false 即可。"
+  },
+  "copy": {
+    "demo_label": "条件情景 · 非收入预测",
+    "motion_toggle": "暂停动效",
+    "_note": "常用可改文案；留空则用模板默认。更多正文文案在 assets/report-template.html 与 runtime.js。"
+  }
+}

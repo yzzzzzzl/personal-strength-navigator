@@ -1,0 +1,5 @@
+<style id="psn-light-theme">
+/* 清新天空：不染暖，纯明亮多彩，冷白清爽、色相鲜亮。 */
+:root{color-scheme:light!important}
+html{filter:invert(1) hue-rotate(180deg) saturate(1.55) brightness(1.06)}
+</style>

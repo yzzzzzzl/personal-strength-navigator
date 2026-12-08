@@ -1,0 +1,7 @@
+<style id="psn-light-theme">
+/* 朝阳主题（默认）：明亮暖白背景 + 多彩词云 + 清爽朝阳感。
+   原理：invert 翻转保证全站浅色与对比度（含 iframe 收入图），
+   再做轻微暖化(sepia)、高饱和(saturate)与提亮(brightness)，避免泛黄显旧。 */
+:root{color-scheme:light!important}
+html{filter:invert(1) hue-rotate(180deg) sepia(.28) saturate(1.6) brightness(1.08) contrast(1.02)}
+</style>
